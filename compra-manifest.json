@@ -1,18 +1,32 @@
 {
+  "id": "/Compra/",
   "name": "Lista de la compra",
   "short_name": "Compra",
   "description": "Lista de la compra familiar en tiempo real",
-  "start_url": "/congelador/compra.html",
+  "start_url": "/Compra/",
+  "scope": "/Compra/",
   "display": "standalone",
   "background_color": "#252B3B",
   "theme_color": "#252B3B",
   "orientation": "portrait",
   "icons": [
     {
-      "src": "/congelador/compra-icon.svg",
+      "src": "compra-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "compra-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "compra-icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "purpose": "any"
     }
   ]
 }
